@@ -13,14 +13,32 @@
       "https://hls-01-rusradio.hostingradio.ru/russkijrok/playlist.m3u8",
       "https://stream01.pcradio.ru/russkiy_rock-hi"
     ],
-    "Русское - ЗГ": [
-      "https://stream01.pcradio.ru/russkoe_zg-hi"
+    "Танцы по-русски Дорожное радио": [
+      "https://dorognoe.hostingradio.ru/dorognoe1945.mp3"
     ],
     "Дорожное радио": [
-      "https://stream01.pcradio.ru/dorozhnoe-hi"
+      "https://dorognoe.hostingradio.ru/dorognoe"
     ],
     "Радио Ваня": [
       "http://icecast-radiovanya.cdnvideo.ru/rv_Happy_Dance"
+    ],
+    "Владимир Высоцкий радио": [
+      "https://stream01.pcradio.app/Visotskiy-hi.aac",
+      "https://stream02.pcradio.app/Visotskiy-hi.aac",
+      "https://stream03.pcradio.app/Visotskiy-hi.aac",
+      "https://stream04.pcradio.app/Visotskiy-hi.aac",
+      "https://stream05.pcradio.app/Visotskiy-hi.aac",
+      "https://stream06.pcradio.app/Visotskiy-hi.aac",      
+      "https://stream01.pcradio.ru/dfm-hi"
+    ],
+    "Высоцкий - Русское Радио": [
+      "https://hls-01-rusradio.hostingradio.ru/vysockij/playlist.m3u8",
+      "https://hls-02-rusradio.hostingradio.ru/vysockij/playlist.m3u8",
+      "https://hls-03-rusradio.hostingradio.ru/vysockij/playlist.m3u8",
+      "https://hls-04-rusradio.hostingradio.ru/vysockij/playlist.m3u8",
+      "https://hls-05-rusradio.hostingradio.ru/vysockij/playlist.m3u8",
+      "https://hls-06-rusradio.hostingradio.ru/vysockij/playlist.m3u8",      
+      "https://hls-01-rusradio.hostingradio.ru/vysockij/playlist.m3u8"
     ]
   }
 }
