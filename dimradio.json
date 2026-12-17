@@ -27,15 +27,16 @@
       "https://hls-01-rusradio.hostingradio.ru/russkijrok/playlist.m3u8",
       "https://stream01.pcradio.ru/russkiy_rock-hi"
     ],
+    "Радио Ваня Весёлый Dance": [
+      "http://icecast-radiovanya.cdnvideo.ru/rv_Happy_Dance"
+    ],
     "Танцы по-русски Дорожное радио": [
       "https://dorognoe.hostingradio.ru/dorognoe1945.mp3"
     ],
     "Дорожное радио": [
       "https://dorognoe.hostingradio.ru/dorognoe"
     ],
-    "Радио Ваня Весёлый Dance": [
-      "http://icecast-radiovanya.cdnvideo.ru/rv_Happy_Dance"
-    ],
+
     "Владимир Высоцкий радио": [
       "https://stream01.pcradio.app/Visotskiy-hi.aac",
       "https://stream02.pcradio.app/Visotskiy-hi.aac",
